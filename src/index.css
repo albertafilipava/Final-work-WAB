@@ -1,0 +1,12 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+::selection {
+  background-color: #ff5e1e;
+  color: #ffffff;
+}
+
+body {
+  user-select: text;
+  -webkit-user-select: text;
+}

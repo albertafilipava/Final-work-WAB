@@ -1,0 +1,6 @@
+{
+  "name": "ShowModel",
+  "description": "Nowoczesna przeglądarka modeli 3D w przeglądarce do prezentacji modeli klientom.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

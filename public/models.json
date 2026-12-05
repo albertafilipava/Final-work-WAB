@@ -1,0 +1,44 @@
+[
+  {
+    "id": "chair",
+    "name": "Krzesło Scandic",
+    "file": "chair.glb",
+    "category": "Meble",
+    "description": "Nowoczesne ergonomiczne krzesło tapicerowane z nogami z litego drewna w stylu skandynawskim."
+  },
+  {
+    "id": "lamp",
+    "name": "Lampa biurkowa Arc",
+    "file": "lamp.glb",
+    "category": "Oświetlenie",
+    "description": "Minimalistyczna lampa biurkowa z mosiężnymi przegubami, kloszem stożkowym i ciepłym oświetleniem LED."
+  },
+  {
+    "id": "example",
+    "name": "Example STL",
+    "file": "example.stl",
+    "category": "Inżynieria",
+    "description": "Przykładowy model 3D"
+  },
+  {
+    "id": "pavilion",
+    "name": "Pawilon architektoniczny",
+    "file": "pavilion.glb",
+    "category": "Architektura",
+    "description": "Koncepcyjny pawilon wystawowy ze smukłymi filarami stalowymi, kamienną podstawą i szklaną elewacją."
+  },
+  {
+    "id": "headphones",
+    "name": "Słuchawki bezprzewodowe",
+    "file": "headphones.glb",
+    "category": "Elektronika",
+    "description": "Profesjonalne słuchawki wokółuszne z anodowanego aluminium ze skórzanymi nausznikami wygłuszającymi."
+  },
+  {
+    "id": "vase",
+    "name": "Wazon fasetowy",
+    "file": "vase.glb",
+    "category": "Design",
+    "description": "Dekoracyjny wazon ceramiczny o dynamicznej geometrii fasetowej wykończony złotą krawędzią wlewu."
+  }
+]
